@@ -11,7 +11,8 @@ native-speaker review has not been claimed. The contribution is split following 
 | Contribution | Review location |
 |---|---|
 | Independently maintained Italian guides | [This repository](../../README.md); separated after [craft-anything #2601](https://github.com/storytold/craft-anything/pull/2601) |
-| Three English source corrections | Separate English-only contribution; see [sources](../../SOURCES.md) |
+| Three English source corrections | [craft-anything #2885](https://github.com/storytold/craft-anything/pull/2885) |
+| Current Italian README and independent-guide link | [craft-anything #2886](https://github.com/storytold/craft-anything/pull/2886) |
 | Italian UI wording: 368 central catalog rows | [craft-i18n #577](https://github.com/storytold/craft-i18n/pull/577) |
 | Language-aware snapshot selectors and Italian language-test row (merged) | [craft-anything #2608](https://github.com/storytold/craft-anything/pull/2608) |
 

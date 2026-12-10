@@ -7,7 +7,8 @@
 
 Traduzione assistita da AI della fonte alla revisione `eef22259`; revisione madrelingua pendente.
 Le verifiche e le regole descritte sono quelle della fonte, non nuove prove eseguite per questa traduzione.
-La nota sul consenso dei plugin MCP è corretta insieme alla fonte inglese in seguito alla review di questa PR.
+La nota sul consenso dei plugin MCP è corretta durante la review; la correzione della fonte inglese
+è proposta separatamente nella [PR #2885](https://github.com/storytold/craft-anything/pull/2885).
 
 Craft Anything legge file ostili ed esegue altri programmi: le segnalazioni vengono prese sul serio.
 
