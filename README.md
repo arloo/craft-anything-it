@@ -24,7 +24,9 @@ Questa raccolta è una contribuzione della community, non documentazione ufficia
 |---|---|
 | [Snapshot e selezione della lingua, #2608](https://github.com/storytold/craft-anything/pull/2608) | Integrato upstream |
 | [Catalogo italiano, craft-i18n #577](https://github.com/storytold/craft-i18n/pull/577) | Proposta separata; richiede review e successiva integrazione nell’app |
-| [Discussione sulle guide, #2601](https://github.com/storytold/craft-anything/pull/2601) | Origine della separazione tra guide indipendenti e contributi upstream |
+| [Correzioni inglesi, #2885](https://github.com/storytold/craft-anything/pull/2885) | In review; tre file Markdown |
+| [README italiano, #2886](https://github.com/storytold/craft-anything/pull/2886) | In review; istruzioni macOS e collegamento alle guide |
+| [Discussione sulle guide, #2601](https://github.com/storytold/craft-anything/pull/2601) | Chiusa come sostituita dalle PR mirate e da questa raccolta |
 
 ## Autore e collaborazione
 

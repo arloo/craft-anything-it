@@ -29,7 +29,9 @@ L’indice e il materiale di review sono contenuti originali della contribuzione
 
 ## Correzioni emerse nella traduzione
 
-Tre chiarimenti sono proposti separatamente upstream, in inglese: il controllo CI non dipende dalla visibilità del repository; il consenso MCP è richiesto per impostazione predefinita ma è configurabile; l’esempio Codex accetta un modello opzionale senza usare `<model>` come se fosse un argomento shell valido. Le corrispondenti guide italiane includono già questi chiarimenti; non vanno scambiati per testo presente nella revisione congelata della fonte.
+Tre chiarimenti sono proposti separatamente upstream, in inglese, nella [PR #2885](https://github.com/storytold/craft-anything/pull/2885): il controllo CI non dipende dalla visibilità del repository; il consenso MCP è richiesto per impostazione predefinita ma è configurabile; l’esempio Codex accetta un modello opzionale senza usare `<model>` come se fosse un argomento shell valido. Le corrispondenti guide italiane includono già questi chiarimenti; non vanno scambiati per testo presente nella revisione congelata della fonte.
+
+La [PR #2886](https://github.com/storytold/craft-anything/pull/2886) aggiorna solo README.it.md upstream, con il link a questa raccolta e le istruzioni macOS correnti. La proposta originale #2601 è chiusa come sostituita da queste due PR; la cronologia resta consultabile.
 
 ## Come aggiornare
 
