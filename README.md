@@ -30,6 +30,6 @@ Questa raccolta è una contribuzione della community, non documentazione ufficia
 
 ## Autore e collaborazione
 
-Contributo di sviluppo di **Alan Michele Taronna (@arloo)**, con assistenza di OpenAI Codex. L’autore ha verificato personalmente ogni riga della propria contribuzione. La revisione linguistica indipendente resta aperta: non è dichiarata un’approvazione madrelingua da parte dei maintainer.
+Contributo di sviluppo di **@arloo**, con assistenza di OpenAI Codex. L’autore ha verificato personalmente ogni riga della propria contribuzione. L’autore, madrelingua italiano, ha verificato e approvato tutte le 368 traduzioni del catalogo, come documentato nella [PR #577](https://github.com/storytold/craft-i18n/pull/577).
 
 Per proporre modifiche, segui [CONTRIBUTING.md](CONTRIBUTING.md). Per le attribuzioni e le licenze, consulta [ATTRIBUTION.md](ATTRIBUTION.md), [LICENSE-MIT](LICENSE-MIT), [LICENSE-APACHE](LICENSE-APACHE) e [NOTICE](NOTICE).
